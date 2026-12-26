@@ -1,5 +1,7 @@
 # BasaTrack
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=github)](https://github.com/sponsors/EJMirasol)
+
 This application assists the brothers and sisters in the Lord's Recovery, specifically in the Southern Philippines, in tracking their daily progress through a synchronized two-year Bible reading schedule. It aims to encourage consistency and corporate pursuit.
 
 ## Features
@@ -76,7 +78,7 @@ lib/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/BasaTrack.git
+   git clone https://github.com/EJMirasol/BasaTrack.git
    cd BasaTrack
    ```
 
@@ -133,7 +135,13 @@ Edit `lib/core/constants/app_constants.dart` to customize motivational messages.
 
 ## Support
 
-For issues or questions, please create an issue in the repository.
+### 💖 Sponsor
+If BasaTrack has been a help to you, consider sponsoring its development:
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=github)](https://github.com/sponsors/EJMirasol)
+
+### 🐛 Issues
+For issues or questions, please [create an issue](https://github.com/EJMirasol/BasaTrack/issues).
 
 ---
 
